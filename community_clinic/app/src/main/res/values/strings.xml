@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Community Clinic</string>
+    <string name="patient_registration">Patient Registration</string>
+    <string name="patient_name_hint">Patient Name</string>
+    <string name="age_hint">Age</string>
+    <string name="select_symptoms">Select Symptoms:</string>
+    <string name="fever">Fever</string>
+    <string name="cough">Cough</string>
+    <string name="headache">Headache</string>
+    <string name="stomach_pain">Stomach Pain</string>
+    <string name="severity_level">Severity Level:</string>
+    <string name="mild">Mild</string>
+    <string name="moderate">Moderate</string>
+    <string name="severe">Severe</string>
+    <string name="submit_record">Submit Record</string>
+    <string name="patient_summary_title">Patient Summary</string>
+    <string name="back_to_registration">Back to Registration</string>
+</resources>
